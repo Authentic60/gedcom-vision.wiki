@@ -1,7 +1,6 @@
 **GEDCOM Vision**
  
 - [[Home]]
-- [[Installation]]
 - [[Usage]]
 - [[Tasks Reference]]
 - [[Troubleshooting]]
