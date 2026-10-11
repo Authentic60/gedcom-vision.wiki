@@ -12,7 +12,6 @@ Welcome! **GEDCOM Vision** is an Excel macro that reads a GEDCOM file (export fr
 
 **Pages**
 
-- [[Installation]]: no installation required :)
 - [[Usage]]: load a GEDCOM file and run an analysis
 - [[Tasks Reference]]: every task the macro can generate, and how people are ranked
 - [[Troubleshooting]]: common problems and fixes
@@ -34,7 +33,6 @@ Bienvenue ! **GEDCOM Vision** est une macro Excel qui lit un fichier GEDCOM (exp
 
 **Pages**
 
-- [[Installation]] : aucune installation requise
 - [[Usage]] : charger un fichier GEDCOM et lancer une analyse
 - [[Tasks Reference]] : toutes les tâches que la macro peut générer, et le classement des fiches
 - [[Troubleshooting]] : problèmes courants et solutions
